@@ -28,6 +28,8 @@ Identify research gaps.
 
 Organize references.
 
+Prepare interview guide.
+
 2. Fikir Tekalign — Research Background
 
 Prepare the research background and problem statement.
@@ -35,6 +37,8 @@ Prepare the research background and problem statement.
 Develop research questions and objectives.
 
 Maintain meeting documentation.
+
+Prepare observation checklist.
 
 3. Fikirte Gebretsadkan — Research Methodology
 
@@ -44,9 +48,11 @@ Define the study population and sampling methods.
 
 Describe the data collection procedures.
 
+Prepare observation checklist.
+
 4. Ruth Gezahegn — Research Instruments and Data Management
 
-Prepare research instruments.
+Prepare quesionnaire.
 
 Organize and manage collected data.
 
